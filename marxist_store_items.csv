@@ -1,4 +1,5 @@
 Item Name,Description,Reporting Category,Price,SKU,Sellable,Variation Name,Item Type
+IDOM 55,In Defence of Marxism Issue 55,IDOM,10.0,M634392,Y, ,Physical
 IDOM 54 Rojava,In Defence of Marxism Issue 54,IDOM,10.0,M7706705,Y, ,Physical
 IDOM 53 Latin America,In Defence of Marxism Issue 53,IDOM,10.0,M481540,Y, ,Physical
 IDOM 52 Sudan,In Defence of Marxism Issue 52,IDOM,10.0,M3564595,Y, ,Physical
@@ -21,7 +22,7 @@ IDOM 36,In Defence of Marxism Issue 36,IDOM,10.0,M7018400,Y, ,Physical
 IDOM 35,In Defence of Marxism Issue 35,IDOM,10.0,M2383425,Y, ,Physical
 IDOM 34,In Defence of Marxism Issue 34,IDOM,10.0,M1385306,Y, ,Physical
 Revolution and  Co...arxist Perspective,Revolution and  Counterrevolution in America: A Marxist Perspective,Books,40.0,M3702075,Y, ,Physical
-PRÉCOMMANDE - Le m...question nationale,PRÉCOMMANDE - Le marxisme et la question nationale,Books,15.0,M9184735,Y, ,Physical
+Le marxisme et la question nationale,Le marxisme et la question nationale,Books,15.0,M1011121,Y, ,Physical
 [PRE-ORDER] Marxis... National Question,[PRE-ORDER] Marxism and the National Question,Books,15.0,M859516,Y, ,Physical
 NEW EDITION - Leni...y Really Stood For,NEW EDITION - Lenin and Trotsky: What They Really Stood For,Books,28.0,M9480430,Y, ,Physical
 Venezuelan Revolut...arxist Perspective,Venezuelan Revolution: A Marxist Perspective,Books,30.0,M98755,Y, ,Physical
@@ -49,7 +50,6 @@ Lenin Selected Wri... National Question,Lenin Selected Writings vol. 3: on The N
 Misère de la Philosophie,Misère de la Philosophie,Books,20.0,M7122970,Y, ,Physical
 Manuscrits de 1844,Manuscrits de 1844,Books,20.0,M3319015,Y, ,Physical
 Les Luttes de classes en France,Les Luttes de classes en France,Books,35.0,M9654907,Y, ,Physical
-Works on France Trilogy,Works on France Trilogy,Books,60.0,M3901861,Y, ,Physical
 Marxism vs Identit...o fight oppression,Marxism vs Identity Politics: How to fight oppression,Books,10.0,M7504812,Y, ,Physical
 Colossus: The Rise... of US Imperialism,Colossus: The Rise and Decline of US Imperialism,Books,28.0,M8850833,Y, ,Physical
 Lenin Selected Wri...evolutions of 1917,Lenin Selected Writings vol. 2: the Revolutions of 1917,Books,34.0,M5560719,Y, ,Physical
@@ -149,6 +149,7 @@ Art and Revolution,Art and Revolution,Books,25.0,M3376991,Y, ,Physical
 Marxism and Terrorism,Marxism and Terrorism,Books,10.0,M11885,Y, ,Physical
 Pragmatism versus Marxism,Pragmatism versus Marxism,Books,30.0,M6512744,Y, ,Physical
 Thawra hatta’l nas...ion until Victory!,Thawra hatta’l nasr! – Revolution until Victory!,Books,25.0,M3418615,Y, ,Physical
+L'Origine de la fa...rivée et de l'État,L'Origine de la famille de la propriété privée et de l'État,Books,20.0,M3174410,Y, ,Physical
 Manifesto of the R...nist International,Manifesto of the Revolutionary Communist International,Booklets,10.0,M288267,Y, ,Physical
 The Fight to Free Palestine,The Fight to Free Palestine,Booklets,10.0,M5295894,Y, ,Physical
 Indigenous Struggl...ight for Socialism,Indigenous Struggle and the Fight for Socialism,Booklets,5.0,M441264,Y, ,Physical
@@ -158,61 +159,61 @@ Climate Crisis and the Marxist Solution,Climate Crisis and the Marxist Solution,
 What is Historical Materialism?,What is Historical Materialism?,Booklets,5.0,M5861713,Y, ,Physical
 How to Organize Re...d other selections,How to Organize Revolution: The Class the Party and the Leadership and other selections,Booklets,5.0,M5864454,Y, ,Physical
 Introduction au marxisme (Collection),Introduction au marxisme (Collection),Booklets,16.0,M1059333,Y, ,Physical
-RCP Member's Handbook,RCP Member's Handbook,Booklets,3.0,M4511843,Y, ,Physical
 Communism or Mutual Aid?,Communism or Mutual Aid?,Booklets,5.0,M7041350,Y, ,Physical
-Rise of Stalinism:...f the Soviet Union,Rise of Stalinism: The degeneration of the Soviet Union,Booklets,5.0,M5493463,Y, ,Physical
+RCP Member's Handbook,RCP Member's Handbook,Booklets,3.0,M4511843,Y, ,Physical
 Marxism and the Emancipation of Women,Marxism and the Emancipation of Women,Booklets,5.0,M3013276,Y, ,Physical
+Rise of Stalinism:...f the Soviet Union,Rise of Stalinism: The degeneration of the Soviet Union,Booklets,5.0,M5493463,Y, ,Physical
 How To Win Strikes!,How To Win Strikes!,Booklets,5.0,M7423910,Y, ,Physical
 Fascism: What it is and how to fight it,Fascism: What it is and how to fight it,Booklets,5.0,M5315725,Y, ,Physical
 Manifeste de l'Int...te révolutionnaire,Manifeste de l'Internationale communiste révolutionnaire,Booklets,10.0,M1618311,Y, ,Physical
 Reform or Revolution,Reform or Revolution,Booklets,5.0,M7985409,Y, ,Physical
-Louis Riel and the Métis Revolution,Louis Riel and the Métis Revolution,Booklets,5.0,M8234752,Y, ,Physical
 Historical Origins...lutionary Marxists,Historical Origins of the Iranian Revolution and the Tasks of the Revolutionary Marxists,Booklets,5.0,M4595640,Y, ,Physical
 Workers' Control and Nationalization,Workers' Control and Nationalization,Booklets,5.0,M8341979,Y, ,Physical
+Louis Riel and the Métis Revolution,Louis Riel and the Métis Revolution,Booklets,5.0,M8234752,Y, ,Physical
 La libération de l...pective communiste,La libération de la Palestine : Une perspective communiste,Booklets,5.0,M2601574,Y, ,Physical
-Marxisme et anarchisme,Marxisme et anarchisme,Booklets,3.6,M5901495,Y, ,Physical
 Transitional Progr...cialist Revolution,Transitional Program for Socialist Revolution,Booklets,5.0,M9801636,Y, ,Physical
-What Way Forward f... Cuban Revolution?,What Way Forward for the Cuban Revolution?,Booklets,5.0,M2089549,Y, ,Physical
+Marxisme et anarchisme,Marxisme et anarchisme,Booklets,3.6,M5901495,Y, ,Physical
 Socialism: Utopian and Scientific,Socialism: Utopian and Scientific,Booklets,5.0,M652451,Y, ,Physical
-Manifeste du Parti communiste,Manifeste du Parti communiste,Booklets,2.0,M4880766,Y, ,Physical
+What Way Forward f... Cuban Revolution?,What Way Forward for the Cuban Revolution?,Booklets,5.0,M2089549,Y, ,Physical
 La lutte des Autoc...pour le socialisme,La lutte des Autochtones et la lutte pour le socialisme,Booklets,8.0,M555193,Y, ,Physical
-What Causes Capitalist Crisis?,What Causes Capitalist Crisis?,Booklets,5.0,M6088710,Y, ,Physical
-La rébellion des Patriotes,La rébellion des Patriotes,Booklets,5.0,M1708904,Y, ,Physical
+Manifeste du Parti communiste,Manifeste du Parti communiste,Booklets,5.0,M4880766,Y, ,Physical
 Manifeste de la CS...nos propres moyens,Manifeste de la CSN : Ne comptons que sur nos propres moyens,Booklets,5.0,M7839415,Y, ,Physical
 Lenin and the National Question,Lenin and the National Question,Booklets,5.0,M2511199,Y, ,Physical
+What Causes Capitalist Crisis?,What Causes Capitalist Crisis?,Booklets,5.0,M6088710,Y, ,Physical
+La rébellion des Patriotes,La rébellion des Patriotes,Booklets,5.0,M1708904,Y, ,Physical
 Black Struggle and...cialist Revolution,Black Struggle and the Socialist Revolution,Booklets,5.0,M1636432,Y, ,Physical
 Classe parti et di...ser une révolution,Classe parti et direction : comment organiser une révolution,Booklets,5.0,M6193785,Y, ,Physical
+Le marxisme et l'émancipation des femmes,Le marxisme et l'émancipation des femmes,Booklets,4.8,M559817,Y, ,Physical
 Lénine sur la question nationale,Lénine sur la question nationale,Booklets,5.0,M3536564,Y, ,Physical
 La montée du stali...l'Union soviétique,La montée du stalinisme et la dégénérescence de l'Union soviétique,Booklets,5.0,M2912385,Y, ,Physical
-Le marxisme et l'émancipation des femmes,Le marxisme et l'émancipation des femmes,Booklets,4.8,M559817,Y, ,Physical
 Introduction au ma...ialisme historique,Introduction au marxisme #2 : Introduction au matérialisme historique,Booklets,5.0,M3436055,Y, ,Physical
 Qu'est ce que le f...ment le combattre?,Qu'est ce que le fascisme et comment le combattre?,Booklets,5.0,M2330101,Y, ,Physical
-Lessons of Chile 1973,Lessons of Chile 1973,Booklets,5.0,M8974320,Y, ,Physical
 Programme of the International,Programme of the International,Booklets,5.0,M6544034,Y, ,Physical
-Le Programme de transition,Le Programme de transition,Booklets,5.0,M2145756,Y, ,Physical
-Salaire prix et profit,Salaire prix et profit,Booklets,5.0,M1554524,Y, ,Physical
 Introduction au ma...tion au socialisme,Introduction au marxisme #1 : Introduction au socialisme,Booklets,5.0,M5044206,Y, ,Physical
+Lessons of Chile 1973,Lessons of Chile 1973,Booklets,5.0,M8974320,Y, ,Physical
+Le Programme de transition,Le Programme de transition,Booklets,5.0,M2145756,Y, ,Physical
 Socialism Made Easy,Socialism Made Easy,Booklets,5.0,M2836554,Y, ,Physical
+Salaire prix et profit,Salaire prix et profit,Booklets,5.0,M1554524,Y, ,Physical
 Introduction au ma...ilosophie marxiste,Introduction au marxisme #4 : Introduction à la philosophie marxiste,Booklets,5.0,M291544,Y, ,Physical
 Introduction au ma...'économie marxiste,Introduction au marxisme #3 : Introduction à l'économie marxiste,Booklets,5.0,M9216850,Y, ,Physical
 Socialisme utopiqu...lisme scientifique,Socialisme utopique et socialisme scientifique,Booklets,5.0,M4199434,Y, ,Physical
 Historic Significa...lions of 1837-1838,Historic Significance of the Rebellions of 1837-1838,Booklets,5.0,M3361106,Y, ,Physical
 The Crimes of British Imperialism,The Crimes of British Imperialism,Booklets,15.0,M789921,Y, ,Physical
-Le programme de l'Internationale,Le programme de l'Internationale,Booklets,5.0,M2092119,Y, ,Physical
 POUR MEMBRES SEULE...des membres du PCR,POUR MEMBRES SEULEMENT - Guide des membres du PCR,Booklets,3.0,M7134828,Y, ,Physical
-Lessons of October,Lessons of October,Booklets,5.0,M1056902,Y, ,Physical
-Revolutionary Press,Revolutionary Press,Booklets,5.0,M7280349,Y, ,Physical
 Révolutions françaises,Révolutions françaises,Booklets,5.0,M8670846,Y, ,Physical
+Le programme de l'Internationale,Le programme de l'Internationale,Booklets,5.0,M2092119,Y, ,Physical
+Revolutionary Press,Revolutionary Press,Booklets,5.0,M7280349,Y, ,Physical
+Lessons of October,Lessons of October,Booklets,5.0,M1056902,Y, ,Physical
+How to Build the RCP,How to Build the RCP,Booklets,5.0,M7545499,Y, ,Physical
 IT'S UP TO US! Manifesto of the CSN,IT'S UP TO US! Manifesto of the CSN,Booklets,5.0,M3746155,Y, ,Physical
+Comment Construire le PCR,Comment Construire le PCR,Booklets,5.0,M3347147,Y, ,Physical
 La presse révolutionnaire,La presse révolutionnaire,Booklets,5.0,M2589508,Y, ,Physical
+Chostakovitch : La...a révolution russe,Chostakovitch : La conscience musicale de la révolution russe,Booklets,5.0,M8062835,Y, ,Physical
 La conception marx... et la révolution),La conception marxiste de L'État (Compléments à L'État et la révolution),Booklets,4.0,M269480,Y, ,Physical
 Les leçons d'Octobre,Les leçons d'Octobre,Booklets,4.0,M2398012,Y, ,Physical
-Chostakovitch : La...a révolution russe,Chostakovitch : La conscience musicale de la révolution russe,Booklets,5.0,M8062835,Y, ,Physical
 Textes sur la presse révolutionnaire,Textes sur la presse révolutionnaire,Booklets,20.0,M8526263,Y, ,Physical
 La révolution d'Octobre (PDF),La révolution d'Octobre (PDF),Booklets,2.0,M6937607,Y, ,Physical
-[Pre-order] How to Build the RCP,[Pre-order] How to Build the RCP,Booklets,5.0,M3875910,Y, ,Physical
 Marxisme et syndicalisme,Marxisme et syndicalisme,Booklets,5.0,M1688369,Y, ,Physical
-[Précommande] Comment Construire le PCR,[Précommande] Comment Construire le PCR,Booklets,5.0,M5967119,Y, ,Physical
 ** CR 29,Communist Revolution Issue 29,Communist Revolution,5.0,M9043915,Y, ,Physical
 CR 28,Communist Revolution Issue 28,Communist Revolution,5.0,M7297477,Y, ,Physical
 CR 27,Communist Revolution Issue 27,Communist Revolution,5.0,M3929349,Y, ,Physical
